@@ -1,14 +1,8 @@
 # Overview
 This project aims to develop and test communication between two Raspberry Pi 4 devices by using Buildroot to create a socket server on one and a socket client on the other. The motivation behind this project stems from the desire to explore low-level network programming and embedded system communication in a controlled environment. A key component of the project is the adaptation and extension of the "Assignment 5 Part 2: Buildroot Embedded Socket Server" from the course "Linux System Programming and Introduction to Buildroot." This assignment originally focused on creating a socket server for QEMU, which will be modified for compatibility with the Raspberry Pi 4 hardware. The project will include the development of a second Buildroot configuration for the socket client, ensuring both can communicate over a network once loaded onto their respective Raspberry Pi 4 units. The diagram below illustrates the intended hardware setup and communication flow between the server and client devices.
 
-+----------------+     Network     +----------------+                                                                                                     
-|                |---------------->|                |                                                                                                     
-|  Raspberry Pi  |                 |  Raspberry Pi  |                                                                                                     
-|    (Socket     |<----------------|    (Socket     |                                                                                                     
-|     Server)    |                 |     Client)    |                                                                                                     
-|                |                 |                |                                                                                                     
-+----------------+                 +----------------+                                                                                                     
-
+Raspberry Pi (Socket Server) <--------- Network ------> Raspberry Pi (Socket Client)
+                                                                                                  
 
 # Target Build System
 The plan is to use Buildroot for both the socket server and client due to its simplicity and flexibility in building custom Linux systems for embedded devices.
