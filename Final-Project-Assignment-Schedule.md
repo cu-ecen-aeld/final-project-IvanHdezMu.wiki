@@ -2,13 +2,13 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue            |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:                | IvanHdezMu       | Create Server Socket App |
-| Sprint 1     | :x:                | IvanHdezMu       | Build Raspberry server buildroot |
-| Sprint 1     | :x:                | IvanHdezMu       | Test Raspberry server buildroot |
-| Sprint 2     | :x:                | IvanHdezMu       | Create client Socket App |
-| Sprint 2     | :x:                | IvanHdezMu       | Build Raspberry client buildroot |
-| Sprint 2     | :x:                | IvanHdezMu       | Test Raspberry client buildroot |
-| Sprint 3     | :x:                | IvanHdezMu       | Test client + server |
+| Sprint 1     | :x:                | IvanHdezMu       | [Create Server Socket App](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/1) |
+| Sprint 1     | :x:                | IvanHdezMu       | [Build Raspberry server buildroot](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/2) |
+| Sprint 1     | :x:                | IvanHdezMu       | [Test Raspberry server buildroot](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/3) |
+| Sprint 2     | :x:                | IvanHdezMu       | [Create client Socket App](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/4) |
+| Sprint 2     | :x:                | IvanHdezMu       | [Build Raspberry client buildroot](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/5) |
+| Sprint 2     | :x:                | IvanHdezMu       | [Test Raspberry client buildroot](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/6) |
+| Sprint 3     | :x:                | IvanHdezMu       | [Test client + server](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/issues/7) |
 
 
 ## Status Icons
