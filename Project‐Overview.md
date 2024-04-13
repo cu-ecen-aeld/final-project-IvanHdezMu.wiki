@@ -24,8 +24,9 @@ This project builds on the next component of the previous courses: [buildroot-as
 
 # Source Code Organization
 
-Buildroot Server Repository will be hosted at [TBD]
-Buildroot Client Repository will be hosted at [TBD]
+[Buildroot Server Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu)
+
+[Buildroot Client Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu)
 
 
 ## Team project members:
