@@ -19,8 +19,6 @@ This project will build upon content covered in previous assignments, lectures, 
 # New Content
 The project will explore new content areas including, but not limited to, cross-compilation for Raspberry Pi 4, advanced network programming techniques in an embedded context, and the integration of custom applications within the Buildroot framework.
 
-# Shared Material
-Portions of the project may leverage shared material or components from previous coursework, adhering to open-source guidelines and proper attribution. Specific details will be documented in the project repository.
 
 # Source Code Organization
 
@@ -33,4 +31,4 @@ Buildroot Client Repository will be hosted at [TBD]
 Iván Hernánde Muñoz (IvanHdezMu)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Final Project Assignment Schedule](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/wiki/Final-Project-Assignment-Schedule)
