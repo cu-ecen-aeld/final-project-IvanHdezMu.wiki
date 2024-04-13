@@ -19,6 +19,8 @@ This project will build upon content covered in previous assignments, lectures, 
 # New Content
 The project will explore new content areas including, but not limited to, cross-compilation for Raspberry Pi 4, advanced network programming techniques in an embedded context, and the integration of custom applications within the Buildroot framework.
 
+# Shared material
+This project builds on the next component of the previous courses: [buildroot-assignments-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki)
 
 # Source Code Organization
 
