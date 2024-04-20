@@ -24,9 +24,9 @@ This project builds on the next component of the previous courses: [buildroot-as
 
 # Source Code Organization
 
-[Buildroot Server Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu)
+[Buildroot Server Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/tree/master/server)
 
-[Buildroot Client Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu)
+[Buildroot Client Repository](https://github.com/cu-ecen-aeld/final-project-IvanHdezMu/tree/master/client)
 
 
 ## Team project members:
