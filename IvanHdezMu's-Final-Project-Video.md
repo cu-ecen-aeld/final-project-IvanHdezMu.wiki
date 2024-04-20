@@ -2,7 +2,7 @@
 This page provide's an overview of Ivan Hernandez contribution to the AESD Final Project
 
 ## Video Outline
-See <TODO: insert link to video>
+[IvanHdezMu's Final Project Video](https://youtu.be/W-i60g2I5gM)
 
 The video demonstrates:
 - Description of the project
